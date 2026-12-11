@@ -161,6 +161,14 @@ This page is provided by <b>慕鈞達（MUJUNDA）</b> for <b>Momo Baby Tracker<
 <b>Minimal security lock record</b>／<b>最小安全鎖定紀錄</b>：刪除開始後，系統會保留最小鎖定紀錄（帳號識別碼／UID 與時間），不含育兒照護紀錄內容，用以降低舊裝置再次寫回雲端的風險。
 </li>
 <li>
+<b>Purchase and verification records</b>／<b>購買與訂閱查驗紀錄</b>：後端保留購買綁定紀錄（使用者代號、購買憑證雜湊（前一筆憑證確認綁定同一帳號時，也保留其雜湊）、商品代號、訂閱狀態、查驗時間），以及與帳號相關的訂閱查驗請求時間紀錄（更新時會移除超過一小時的時間，紀錄本身仍保留），用於防止濫用、防止購買被重複綁定與帳務需求；目前沒有設定自動清除期限。<br>
+The server keeps the purchase binding record (user ID, the purchase token hash and, when confirmed bound to the same account, the previous token hash, product ID, subscription state, verification time) and account-linked subscription verification request times (entries older than one hour are removed on update; the record itself remains), to prevent abuse and duplicate binding and for accounting. No automatic deletion period is currently set.
+</li>
+<li>
+<b>Legacy trial records &amp; older data</b>／<b>舊試用紀錄與舊版資料</b>：停用前留下的試用核對紀錄可能仍保留（可能含裝置識別碼雜湊、使用者代號、電子郵件與試用期間，現已不再新增）。清單外的舊版雲端資料可能需要另行清理，可寄信至 contact@mujunda.com 申請查核。<br>
+Records from the retired trial check may remain (possibly including a device identifier hash, user ID, email and trial period; no new ones are created). Older cloud data outside the supported list may need separate clean-up; email contact@mujunda.com to request a check.
+</li>
+<li>
 <b>Other devices &amp; email deletion</b>／<b>其他裝置或透過 Email 刪帳之本機</b>：其他手機／平板上的本機資料不會自動清除；透過 Email 刪除雲端帳號也不會自動解除原手機的本機鎖定。請於裝置上登出、卸載或至系統設定清除本 App 資料（清除前請先備份本機照片）。
 </li>
 <li>
@@ -176,7 +184,7 @@ This page is provided by <b>慕鈞達（MUJUNDA）</b> for <b>Momo Baby Tracker<
 <p>Related／相關： <a href="https://hpes92077-lab.github.io/momo-baby-policy/">Privacy Policy／隱私權政策</a></p>
 
 <hr>
-<p>© 2026 慕鈞達（MUJUNDA） · 萌萌育兒記（Momo Baby Tracker） · Page revised: 2026-11-14</p>
+<p>© 2026 慕鈞達（MUJUNDA） · 萌萌育兒記（Momo Baby Tracker） · Page revised: 2026-12-11</p>
 
 </body>
 </html>
